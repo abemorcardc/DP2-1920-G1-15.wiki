@@ -1,3 +1,4 @@
+# Detalles de las historias de usuario
 ## Mecánico muestra avería
 Como mecánico quiero poder ver en detalle una avería concreta de un vehículo para controlar el estado del vehículo.
 * Escenario positivo:
