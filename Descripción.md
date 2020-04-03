@@ -11,3 +11,6 @@ De este modo, un cliente podrá ver qué averías presentan sus vehículos, cuan
 * Avería
 * Cita
 * Mecánico
+
+## Diagrama de clases
+[Diagrama](https://drive.google.com/file/d/171qdq2qYtiYZGNU95VdJor9reqV4swFc/view?usp=sharing)
