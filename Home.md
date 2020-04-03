@@ -12,4 +12,5 @@
 * Abel Morante Caraballo
 * David Soto Ponce
 
-Navega por las páginas de la columna derecha para conocer más detalles.
+
+**Navega por las páginas de la columna derecha para conocer más detalles.**
