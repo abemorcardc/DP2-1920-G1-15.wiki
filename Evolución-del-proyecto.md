@@ -10,3 +10,5 @@ Hemos entregado un Documento de descripción del proyecto que incluye:
 
 # [Sprint 2: lunes 30 de marzo de 2020](https://github.com/abemorcardc/DP2-1920-G1-15/wiki/Historias-de-usuario-para-el-segundo-Sprint)
 A día 30 de marzo de 2020 hemos completado el 66% de las historias de usuario, sus pruebas unitarias y automatizadas utilizando Travis CI.
+
+# [Sprint 3: lunes 11 de mayo de 2020](https://github.com/abemorcardc/DP2-1920-G1-15/wiki/Historias-de-usuario-para-el-tercer-Sprint)
