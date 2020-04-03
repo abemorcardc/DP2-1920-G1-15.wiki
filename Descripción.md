@@ -1,0 +1,13 @@
+# Descripción de la página web a desarrollar
+
+Nuestra página web trata de un taller de mecánica ficticio llamado “Talleres Paco”.
+En ella, el usuario podrá añadir sus vehículos y pedir cita para que éstos sean revisados.
+Los mecánicos que asistan a dichas citas podrán asociar las averías que hayan encontrado en el vehículo a esas citas.
+De este modo, un cliente podrá ver qué averías presentan sus vehículos, cuando fueron detectadas, si han sido arregladas, … etc.
+
+## Entidades involucradas en la aplicación web:
+* Cliente
+* Vehículo
+* Avería
+* Cita
+* Mecánico
