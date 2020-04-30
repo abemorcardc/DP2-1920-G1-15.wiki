@@ -18,7 +18,7 @@ Como mecánico quiero modificar la avería de un vehículo para actualizar el es
 * Escenario positivo:
 El mecánico modifica alguno de los atributos de una avería. Por ejemplo, modifica las piezas necesarias para la reparación.
 * Escenario negativo:
-Un mecánico introduce una fecha pasada en el formulario.
+Un mecánico introduce un dato incorrecto en el formulario.
 
 ## Cliente lista averías
 Como cliente quiero poder listar las diversas averías que pueda tener mi vehículo, para poder saber cuántas son y cuales son.
