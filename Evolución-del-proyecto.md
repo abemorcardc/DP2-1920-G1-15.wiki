@@ -12,5 +12,5 @@ Hemos entregado un Documento de descripción del proyecto que incluye:
 A día 30 de marzo de 2020 hemos completado el 66% de las historias de usuario, sus pruebas unitarias y automatizadas utilizando Travis CI.
 
 # [Sprint 3: lunes 11 de mayo de 2020](https://github.com/abemorcardc/DP2-1920-G1-15/wiki/Historias-de-usuario-para-el-tercer-Sprint)
-
+A día 11 de mayo de 2020 hemos completado el 85% de las historias de usuario añadiendo pruebas de integración, end-to-end y de interfaz para todas las historias.
 # [Sprint 4: viernes 5 de junio de 2020](https://github.com/abemorcardc/DP2-1920-G1-15/wiki/Historias-de-usuario-para-el-último-Sprint)
