@@ -11,7 +11,7 @@ Como mecánico quiero crear una avería de un vehículo concretando el nombre, d
 * Escenario positivo:
 Un mecánico revisa un vehículo en una cita y detecta una avería. Posteriormente pasa a introducir el nombre, descripción, coste, tiempo, piezas necesarias, complejidad de la avería en el ordenador.
 * Escenario negativo:
-Un mecánico en el formulario de creación deja la descripción en blanco.No se crea la avería ya que es un campo obligatorio.
+Un mecánico en el formulario de creación deja la nombre en blanco. No se crea la avería ya que es un campo obligatorio.
 
 ## Mecánico modifica avería
 Como mecánico quiero modificar la avería de un vehículo para actualizar el estado de ésta.
