@@ -6,7 +6,7 @@ Hemos entregado un Documento de descripción del proyecto que incluye:
 * Al menos un escenario positivo y un escenario negativo definidos por cada 
 * historia de usuario 
 * Planificación de las historias de usuario para los sprints siguientes y una asignación 
-* de historias por parejas.
+de historias por parejas.
 
 # [Sprint 2: lunes 30 de marzo de 2020](https://github.com/abemorcardc/DP2-1920-G1-15/wiki/Historias-de-usuario-para-el-segundo-Sprint)
 A día 30 de marzo de 2020 hemos completado el 66% de las historias de usuario, sus pruebas unitarias y automatizadas utilizando Travis CI.
