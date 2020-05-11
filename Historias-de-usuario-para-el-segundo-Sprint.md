@@ -13,6 +13,8 @@ Como cliente quiero poder mostrar los detalles de mis citas, podrá observar la 
 El cliente selecciona una de las citas de su lista de citas y podrá observar fecha 04/05/2020, "quiero cambiar la llanta de la rueda", no es urgente, la cita es para preparar la itv, coste y duración 0 porque no se ha realizado, está pendiente de aceptación y el mecánico pendiente de asignación.
 * Escenario negativo:
 El cliente intenta acceder a los detalles de una cita que no es suya.
+* Escenario negativo:
+El cliente intenta acceder a los detalles de una cita que no existe.
 
 ## Cliente crea cita
 Como cliente quiero poder crear citas, para poder ir al taller cierta fecha con la confianza de que habrá un mecánico disponible que me atenderá.
@@ -20,6 +22,12 @@ Como cliente quiero poder crear citas, para poder ir al taller cierta fecha con 
 El cliente crea una cita proporcionando la fecha, una descripción, si es urgente, el tipo de cita y un vehículo propio que será requerida en un formulario.
 * Escenario negativo:
 El cliente intenta crear una cita con una fecha pasada.
+* Escenario negativo:
+El cliente intenta crear una cita que no tiene asignada un vehículo, por lo que se le redirije al formulario.
+* Escenario negativo:
+El cliente intenta crear una cita que tiene algún campo vacío, por lo que se le redirije al formulario.
+* Escenario negativo:
+El cliente intenta crear una cita que tiene la fecha y/u hora en un formato incorrecto, por lo que se le redirije al formulario.
 
 ## Cliente cancela cita
 Como cliente quiero poder cancelar una cita, para tener la posibilidad de anularla en caso de no poder asistir a la cita por algún imprevisto.
@@ -27,6 +35,8 @@ Como cliente quiero poder cancelar una cita, para tener la posibilidad de anular
 El cliente decide cancelar su cita, y como lo hace con un tiempo de antelación adecuada la elimina sin problema.
 * Escenario negativo:
 El cliente decide cancelar su cita, pero como lo hace a menos de 24H de su cita, el sistema no le deja cancelar su cita.
+* Escenario negativo:
+El cliente intenta cancelar una cita de otro usuario, pero el sistema se lo impide.
 
 ## Cliente lista sus vehículos
 Como cliente quiero poder listar todos mis vehículos para saber los vehículos que puedo llevar al taller.
@@ -48,6 +58,8 @@ Como cliente quiero poder añadir un vehículo para poder obtener una cita para 
 Un cliente crea un vehículo con matrícula, modelo, kilometraje, tipo de vehículo y fecha de matriculación correctos y se añade forma exitosa.
 * Escenario negativo:
 Un cliente intenta crear un vehículo pero le falta la matrícula y el sistema no se lo permite.
+* Escenario negativo:
+Un cliente intenta crear un vehículo que tiene errores en algunos de los campos, por lo que se le redirije al formulario.
 
 ## Cliente actualiza vehículo
 Como cliente quiero poder actualizar mi vehículo para poder modificar los datos de éste.
@@ -55,6 +67,10 @@ Como cliente quiero poder actualizar mi vehículo para poder modificar los datos
 Un cliente accede a los datos de su vehículo, los modifica de forma adecuada y el sistema actualiza el vehículo.
 * Escenario negativo:
 Un cliente intenta actualizar un vehículo con el kilometraje negativo y el sistema le impide realizar la modificación.
+* Escenario negativo:
+Un cliente intenta actualizar un vehículo que no es suyo, por lo que el sistema se lo impide.
+* Escenario negativo:
+Un cliente intenta actualizar un vehículo que tiene errores en algunos de los campos, por lo que se le redirije al formulario.
 
 ## Cliente da de baja vehículo
 Como cliente quiero poder dar de baja mi vehículo del sistema para poder quitar de mi perfil vehículos que ya no me pertenecen.
@@ -89,4 +105,4 @@ Como mecánico quiero poder listar todas las averías de un vehículo para conoc
 * Escenario positivo:
 El mecánico obtiene una lista de todas las averías de un vehículo con nombre de la avería, descripción, complejidad, si está reparada, el vehículo dañado y la cita correspondiente.
 * Escenario negativo:
-Un mecánico intenta listar las averías de un vehículo del que se encarga otro mecánico.
+Un mecánico intenta listar las averías de un vehículo del que se encarga otro mecánico, por lo que el sistema se lo impide.
