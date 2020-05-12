@@ -38,21 +38,21 @@ El cliente decide cancelar su cita, pero como lo hace a menos de 24H de su cita,
 * Escenario negativo:
 El cliente intenta cancelar una cita de otro usuario, pero el sistema se lo impide.
 
-## Cliente lista sus vehículos
+## Cliente lista sus vehículos: Javier y Abel
 Como cliente quiero poder listar todos mis vehículos para saber los vehículos que puedo llevar al taller.
 * Escenario positivo:
 Un cliente se mete en su lista de vehículos y obtiene todos sus vehículos.
 * Escenario negativo:
 Un cliente se mete en su lista de vehículos, pero no ha creado ninguno y no puede acceder a su lista.
 
-## Cliente muestra vehículo
+## Cliente muestra vehículo: Javier y Abel
 Como cliente quiero poder ver con detalle mi vehículo para saber en todo momento las características que posee.
 * Escenario positivo:
 Un cliente se mete en los detalles de su vehículo y ve es una furgoneta, matrícula 4738DMM citroen, 250000 km y fecha de matriculación de 14/03/2010.
 * Escenario negativo:
 Un cliente se mete en los detalles de un vehículo que no es suyo, pero el sistema le deniega el acceso.
 
-## Cliente añade vehículo
+## Cliente añade vehículo: Javier y Abel
 Como cliente quiero poder añadir un vehículo para poder obtener una cita para éste.
 * Escenario positivo:
 Un cliente crea un vehículo con matrícula, modelo, kilometraje, tipo de vehículo y fecha de matriculación correctos y se añade forma exitosa.
@@ -61,7 +61,7 @@ Un cliente intenta crear un vehículo pero le falta la matrícula y el sistema n
 * Escenario negativo:
 Un cliente intenta crear un vehículo que tiene errores en algunos de los campos, por lo que se le redirije al formulario.
 
-## Cliente actualiza vehículo
+## Cliente actualiza vehículo: Javier y Abel
 Como cliente quiero poder actualizar mi vehículo para poder modificar los datos de éste.
 * Escenario positivo:
 Un cliente accede a los datos de su vehículo, los modifica de forma adecuada y el sistema actualiza el vehículo.
@@ -72,35 +72,35 @@ Un cliente intenta actualizar un vehículo que no es suyo, por lo que el sistema
 * Escenario negativo:
 Un cliente intenta actualizar un vehículo que tiene errores en algunos de los campos, por lo que se le redirije al formulario.
 
-## Cliente da de baja vehículo
+## Cliente da de baja vehículo: Javier y Abel
 Como cliente quiero poder dar de baja mi vehículo del sistema para poder quitar de mi perfil vehículos que ya no me pertenecen.
 * Escenario positivo:
 El cliente vende su vehículo y lo da de baja de manera exitosa.
 * Escenario negativo:
 El cliente intenta dar de baja un vehículo que no le pertenece y por lo tanto, no puede realizar esta operación.
 
-## Mecánico lista sus citas
+## Mecánico lista sus citas: Flor y Ángel
 Como mecánico quiero poder listar todas sus citas para conocer cuando tengo que atender una cita.
 * Escenario positivo:
 El mecánico quiere saber si tiene que atender una cita al día siguiente a una determinada hora y al listar, le sale todas las citas.
 * Escenario negativo: 
 El mecánico intenta listar las citas buscando de otro mecánico, pero no puede hacerlo.
 
-## Mecánico muestra una cita
+## Mecánico muestra una cita: Flor y Ángel
 Como mecánico quiero mostrar todos los detalles una cita para conocer todos los detalles de ésta, como la descripción,la hora a la que se realiza, el tipo, el coste, el tiempo de cita, el vehículo asignado, el estado de la cita y si es urgente.
 * Escenario positivo: 
 El mecánico quiere ver todos los detalles de una cita y al mostrarla ve que está acordada la cita el lunes a las 12:30, el vehículo no arranca, el tiempo de 5 minutos, un coste asociado, muy urgente, coche con 200000 km, es una cita pendiente y de reparación.
 * Escenario negativo:
 El mecánico intenta ver los detalles de una cita que no es suya y no puede porque no tiene acceso.
 
-## Mecánico actualiza cita
+## Mecánico actualiza cita: Flor y Ángel
 Como mecánico quiero actualizar una cita para modificar datos de ésta.
 * Escenario positivo:
 Al mecánico le surge un imprevisto y no puede atender la cita, así que modifica la fecha de la cita.
 * Escenario negativo: 
 Un mecánico introduce una fecha pasada por lo que la cita no se actualiza.
 
-## Mecánico lista todas las averías de un vehículo
+## Mecánico lista todas las averías de un vehículo: Flor y Ángel
 Como mecánico quiero poder listar todas las averías de un vehículo para conocer cuántos defectos tiene el vehículo.
 * Escenario positivo:
 El mecánico obtiene una lista de todas las averías de un vehículo con nombre de la avería, descripción, complejidad, si está reparada, el vehículo dañado y la cita correspondiente.
