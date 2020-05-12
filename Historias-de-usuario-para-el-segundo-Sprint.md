@@ -1,13 +1,13 @@
 # Detalles de las historias de usuario
 
-## Cliente lista sus citas
+## Cliente lista sus citas: Abraham y David
 Como cliente quiero poder listar mis citas, para poder ver el estado y la fecha de éstas.
 * Escenario positivo:
 El cliente accede a la lista de sus citas desde la cual puede comprobar si han sido aceptadas y las fechas de esas citas.
 * Escenario negativo:
 El cliente intenta listar las citas de otro cliente.
 
-## Cliente muestra una cita
+## Cliente muestra una cita: Abraham y David
 Como cliente quiero poder mostrar los detalles de mis citas, podrá observar la fecha, una descripción del motivo de la cita, si es urgente, el tipo de cita, el coste, la duración, si ha sido aceptada y el mecánico que la realizará.
 * Escenario positivo:
 El cliente selecciona una de las citas de su lista de citas y podrá observar fecha 04/05/2020, "quiero cambiar la llanta de la rueda", no es urgente, la cita es para preparar la itv, coste y duración 0 porque no se ha realizado, está pendiente de aceptación y el mecánico pendiente de asignación.
@@ -16,7 +16,7 @@ El cliente intenta acceder a los detalles de una cita que no es suya.
 * Escenario negativo:
 El cliente intenta acceder a los detalles de una cita que no existe.
 
-## Cliente crea cita
+## Cliente crea cita: Abraham y David
 Como cliente quiero poder crear citas, para poder ir al taller cierta fecha con la confianza de que habrá un mecánico disponible que me atenderá.
 * Escenario positivo:
 El cliente crea una cita proporcionando la fecha, una descripción, si es urgente, el tipo de cita y un vehículo propio que será requerida en un formulario.
@@ -29,7 +29,7 @@ El cliente intenta crear una cita que tiene algún campo vacío, por lo que se l
 * Escenario negativo:
 El cliente intenta crear una cita que tiene la fecha y/u hora en un formato incorrecto, por lo que se le redirije al formulario.
 
-## Cliente cancela cita
+## Cliente cancela cita: Abraham y David
 Como cliente quiero poder cancelar una cita, para tener la posibilidad de anularla en caso de no poder asistir a la cita por algún imprevisto.
 * Escenario positivo:
 El cliente decide cancelar su cita, y como lo hace con un tiempo de antelación adecuada la elimina sin problema.
