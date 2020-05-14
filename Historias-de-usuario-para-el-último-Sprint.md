@@ -20,6 +20,8 @@ Como mecánico quiero poder ver la información de un cliente para poder obtener
 Un mecánico se mete en el perfil del cliente con el que tiene una cita próximamente para obtener más información sobre éste.
 * Escenario negativo:
 Un mecánico trata de acceder al perfil de un cliente con un id que no existe, por lo que el sistema se lo impide.
+* Escenario negativo:
+Un mecánico trata de acceder al perfil de un cliente con el que no tiene ninguna cita, por lo que el sistema se lo impide.
 
 ## Mecánico lista citas pendientes y las acepta: Flor y Ángel
 Como mecánico quiero poder ver todas la citas pendientes para poder aceptarlas.
