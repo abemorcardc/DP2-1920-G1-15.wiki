@@ -26,7 +26,8 @@ A día 30 de marzo de 2020 hemos completado el 66% de las historias de usuario, 
 * Evaluación del trabajo del equipo: Hemos trabajado en parejas equilibradas. Pruebas de controladores no asimiladas.
 ##### Abraham y David: En un principio nos repartimos las 4 historias de usuario entre los dos para balancear la carga de trabajo, pero empezamos a ayudarnos entre nosotros solucionando errores, así que al final acabamos los dos implementando las historias de usuarios. Los dos hicimos los test unitarios correspondientes a nuestras historias (trabajamos juntos ya que fue la primera que realizábamos pruebas y tuvimos dudas). Horas de trabajo: 32h David, 29h Abraham.
 ##### Flor y Ángel: Nos repartimos las 4 historias de usuario entre los dos para balancear la carga de trabajo. Hicimos los test unitarios correspondientes a nuestras historias. Horas de trabajo: 49h Flor, 25h Ángel.
-##### Abel y Javier:
+##### Abel y Javier: Quedamos de manera continua para implementar las historias que nos habían tocado juntos, al igual que las pruebas, de modo que discutíamos el cómo implementar la historia de usuario en cuestión y mientras uno escribía el código, el otro revisaba que no hubiera errores. Horas de trabajo: 34h Abel, 34h Javier.
+
 
 
 # [Sprint 3: lunes 11 de mayo de 2020](https://github.com/abemorcardc/DP2-1920-G1-15/wiki/Historias-de-usuario-para-el-tercer-Sprint)
