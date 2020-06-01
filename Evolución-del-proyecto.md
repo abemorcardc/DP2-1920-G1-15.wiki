@@ -11,7 +11,7 @@ de historias por parejas.
 * ¿Qué se hizo bien?: Buena gestión del tiempo, buen reparto de los puntos de historia para cada pareja.
 * ¿Qué puede o debe hacerse mejor?: Definir los escenarios negativos. 
 * ¿Qué se debe dejar de hacer?: Nada, no ha habido malos hábitos/conductas.
-* ¿Qué acciones realizaremos para el siguiente Sprint?: Nada.
+* ¿Qué acciones realizaremos para el siguiente Sprint?: Nada nuevo, mantener las buenas conductas.
 * Evaluación del trabajo del equipo: Buen rendimiento y buena comunicación. 
 ##### Evaluación por parejas: En este sprint no hicimos parejas, fue todo grupal. Hemos trabajado aproximadamente 1 hora cada uno para realizar estas tareas.
 
@@ -22,9 +22,9 @@ A día 30 de marzo de 2020 hemos completado el 66% de las historias de usuario, 
 * ¿Qué se hizo bien?: Buena gestión del tiempo, buen reparto de los puntos de historia para cada pareja.
 * ¿Qué puede o debe hacerse mejor?: Nombrar mejor las ramas de mejoras.
 * ¿Qué se debe dejar de hacer?: Nada, no ha habido malos hábitos/conductas. 
-* ¿Qué acciones realizaremos para el siguiente Sprint?: Nada.
+* ¿Qué acciones realizaremos para el siguiente Sprint?: Nada nuevo, mantener las buenas conductas.
 * Evaluación del trabajo del equipo: Hemos trabajado en parejas equilibradas. Pruebas de controladores no asimiladas.
-##### Abraham y David:
+##### Abraham y David: En un principio nos repartimos las 4 historias de usuario entre los dos para balancear la carga de trabajo, pero empezamos a ayudarnos entre nosotros solucionando errores, así que al final acabamos los dos implementando las historias de usuarios. Los dos hicimos los test unitarios correspondientes a nuestras historias (trabajamos juntos ya que fue la primera que realizábamos pruebas y tuvimos dudas). Horas de trabajo: 32h David, 29h Abraham.
 ##### Flor y Ángel: Nos repartimos las 4 historias de usuario entre los dos para balancear la carga de trabajo. Hicimos los test unitarios correspondientes a nuestras historias. Horas de trabajo: 49h Flor, 25h Ángel.
 ##### Abel y Javier:
 
@@ -38,7 +38,7 @@ A día 11 de mayo de 2020 hemos completado el 85% de las historias de usuario a�
 * ¿Qué se debe dejar de hacer?: Crear ramas que no se mergean al final.
 * ¿Qué acciones realizaremos para el siguiente Sprint? Mejor organización en la política de ramas del equipo.
 * Evaluación del trabajo del equipo: Hemos realizado muchas reuniones telemáticas para trabajar en grupo y resolver dudas que a otros compañeros les surjan.
-##### Abraham y David:
+##### Abraham y David: Nos repartimos 1 historia de usuario para cada uno. Las pruebas también las repartimos para que tuviéramos más o menos la misma carga de trabajo. Horas de trabajo: David 36h , Abraham 35h. 
 ##### Flor y Ángel: Flor hizo la historia de usuario y Ángel los tests de integración y end to end. Flor hizo las de interfaz de usuario. Horas de trabajo: Flor 54h, Ángel 30h.
 ##### Abel y Javier:
 
@@ -48,8 +48,8 @@ A día 31 de mayo de 2020 hemos completado el 100% de las historias de usuario.
 ##### Análisis retrospectivo
 * ¿Qué se hizo bien?: Buena gestión del tiempo, buen reparto de los puntos de historia para cada pareja.
 * ¿Qué puede o debe hacerse mejor? Nada.
-* ¿Qué se debe dejar de hacer?: Nada.
+* ¿Qué se debe dejar de hacer?: Nada nuevo, mantener las buenas conductas.
 * Evaluación del trabajo del equipo: Hemos trabajado rápido cuando hemos tenido la información a nuestra disposición.
-##### Abraham y David:
+##### Abraham y David: Tuvimos una historia de usuario y la realizó Abraham. En cuanto a las pruebas nos las repartimos para que tuviéramos la misma carga de trabajo y poder hacer cada uno un tipo de escenario (Abraham positivo y David negativo).  En cuanto al profiling lo hizo David y el refactoring lo hizo Abraham. Horas de trabajo: David 29h , Abraham 33h
 ##### Flor y Ángel: Teníamos dos historias de usuario y cada uno hemos hecho la implementación y las pruebas de la historia. Horas de trabajo: 25h Flor, 15h Ángel.
 ##### Abel y Javier:
