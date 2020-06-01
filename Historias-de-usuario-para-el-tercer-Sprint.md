@@ -29,4 +29,4 @@ Como cliente quiero poder listar las diversas averías que pueda tener mi vehíc
 * Escenario positivo:
 El cliente está interesado en ver las averías de su vehículo, y al listar las averías le salen dos.
 * Escenario negativo:
-El cliente no tiene ningún coche asociado, por lo tanto, no puede listar las averías de ninguno ya que no tiene coches asociados.
+El cliente intenta listar las averías de otro vehículo que no es suyo, el sistema no le deja acceder.
