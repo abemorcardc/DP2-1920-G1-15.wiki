@@ -93,8 +93,6 @@ Como mecánico quiero actualizar una cita para modificar datos de ésta.
 Al mecánico le surge un imprevisto y no puede atender la cita, así que modifica la fecha de la cita.
 * Escenario negativo: 
 Un mecánico introduce una fecha pasada por lo que la cita no se actualiza.
-* Escenario negativo: 
-Un mecánico intenta acceder al formulario de actualización de una cita que no tiene asignada, por lo que el sistema se lo impide.
 
 ## Mecánico lista todas las averías de un vehículo: Flor y Ángel
 Como mecánico quiero poder listar todas las averías de un vehículo para conocer cuántos defectos tiene el vehículo.
