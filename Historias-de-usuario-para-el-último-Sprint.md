@@ -5,7 +5,7 @@ Como cliente quiero poder mostrar los detalles de una avería que pueda tener mi
 * Escenario positivo:
 El cliente está interesado en ver los detalles de una avería de su vehículo, y al mostrar la avería ve que el coste de arreglarla, el tiempo que se tardará en arreglarla, y que necesitan pedir una pieza para esa reparación, entre otros detalles.
 * Escenario negativo:
-El vehículo del cliente no tiene ninguna avería asociada, por lo tanto, no puede mostrar los detalles de ninguna avería.
+Un cliente intenta mostrar la avería asociada a un coche asociado a otro cliente, pero como esa avería no es suya, el sistema le deniega la petición.
 
 ## Mecánico muestra vehículo: Javier y Abel
 Como mecánico quiero poder ver todos los detalles de un vehículo afectados por una avería que haya detectado para conocer los detalles de éste.
