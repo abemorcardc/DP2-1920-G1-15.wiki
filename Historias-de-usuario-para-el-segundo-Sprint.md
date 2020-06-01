@@ -43,12 +43,12 @@ Como cliente quiero poder listar todos mis vehículos para saber los vehículos 
 * Escenario positivo:
 Un cliente se mete en su lista de vehículos y obtiene todos sus vehículos.
 * Escenario negativo:
-Un cliente se mete en su lista de vehículos, pero no ha creado ninguno y no puede acceder a su lista.
+Un cliente se mete en la lista de vehículos de otro cliente, pero le aparecen los suyos.
 
 ## Cliente muestra vehículo: Javier y Abel
 Como cliente quiero poder ver con detalle mi vehículo para saber en todo momento las características que posee.
 * Escenario positivo:
-Un cliente se mete en los detalles de su vehículo y ve es una furgoneta, matrícula 4738DMM citroen, 250000 km y fecha de matriculación de 14/03/2010.
+Un cliente se mete en los detalles de su vehículo y ve su matricula, el tipo de vehículo, el modelo, el kilometraje y la fecha de matriculación.
 * Escenario negativo:
 Un cliente se mete en los detalles de un vehículo que no es suyo, pero el sistema le deniega el acceso.
 
@@ -57,9 +57,7 @@ Como cliente quiero poder añadir un vehículo para poder obtener una cita para 
 * Escenario positivo:
 Un cliente crea un vehículo con matrícula, modelo, kilometraje, tipo de vehículo y fecha de matriculación correctos y se añade forma exitosa.
 * Escenario negativo:
-Un cliente intenta crear un vehículo pero le falta la matrícula y el sistema no se lo permite.
-* Escenario negativo:
-Un cliente intenta crear un vehículo que tiene errores en algunos de los campos, por lo que se le redirije al formulario.
+Un cliente intenta crear un vehículo que tiene errores en algunos de los campos, por lo que se le redirige al formulario.
 
 ## Cliente actualiza vehículo: Javier y Abel
 Como cliente quiero poder actualizar mi vehículo para poder modificar los datos de éste.
