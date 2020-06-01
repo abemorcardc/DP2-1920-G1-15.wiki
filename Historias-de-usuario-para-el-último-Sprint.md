@@ -12,7 +12,7 @@ Como mecánico quiero poder ver todos los detalles de un vehículo afectados por
 * Escenario positivo:
 Un mecánico accede a un vehículo a partir de una cita.
 * Escenario negativo:
-Un mecánico intenta acceder a un vehículo con una id que no existe, por lo que el sistema no se lo permite.
+Un mecánico intenta acceder a un vehículo con el que no tiene citas.
 
 ## Mecánico muestra Cliente: Flor y Ángel
 Como mecánico quiero poder ver la información de un cliente para poder obtener más información acerca de éste.
