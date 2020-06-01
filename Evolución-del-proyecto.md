@@ -41,7 +41,7 @@ A día 11 de mayo de 2020 hemos completado el 85% de las historias de usuario a�
 * Evaluación del trabajo del equipo: Hemos realizado muchas reuniones telemáticas para trabajar en grupo y resolver dudas que a otros compañeros les surjan.
 ##### Abraham y David: Nos repartimos 1 historia de usuario para cada uno. Las pruebas también las repartimos para que tuviéramos más o menos la misma carga de trabajo. Horas de trabajo: David 36h , Abraham 35h. 
 ##### Flor y Ángel: Flor hizo la historia de usuario y Ángel los tests de integración y end to end. Flor hizo las de interfaz de usuario. Horas de trabajo: Flor 54h, Ángel 30h.
-##### Abel y Javier:
+##### Abel y Javier: Realizamos rápidamente la historia de usuario de este sprint y a continuación empezamos a implementar los tests unitarios así como los de integración y E2E tanto para esa historia como para las historias que ya habíamos desarrollado en el sprint anterior. Horas de trabajo: Abel 32h, Javier 32h.
 
 # [Sprint 4: viernes 5 de junio de 2020](https://github.com/abemorcardc/DP2-1920-G1-15/wiki/Historias-de-usuario-para-el-último-Sprint)
 A día 31 de mayo de 2020 hemos completado el 100% de las historias de usuario.
@@ -53,4 +53,4 @@ A día 31 de mayo de 2020 hemos completado el 100% de las historias de usuario.
 * Evaluación del trabajo del equipo: Hemos trabajado rápido cuando hemos tenido la información a nuestra disposición.
 ##### Abraham y David: Tuvimos una historia de usuario y la realizó Abraham. En cuanto a las pruebas nos las repartimos para que tuviéramos la misma carga de trabajo y poder hacer cada uno un tipo de escenario (Abraham positivo y David negativo).  En cuanto al profiling lo hizo David y el refactoring lo hizo Abraham. Horas de trabajo: David 29h , Abraham 33h
 ##### Flor y Ángel: Teníamos dos historias de usuario y cada uno hemos hecho la implementación y las pruebas de la historia. Horas de trabajo: 25h Flor, 15h Ángel.
-##### Abel y Javier:
+##### Abel y Javier: Hemos implementado la historia de usuario que nos tocaba en este sprint y hechos sus tests. Tras esto, hemos realizado las pruebas de rendimiento de todas las pruebas anteriormente implementadas por nosotros. Una vez tuvimos los resultados de las pruebas de rendimiento, seleccionamos una historia para realizar profiling y por último realizamos refactoring con los resultados de analizar el proyecto con SonarQube.
