@@ -21,8 +21,6 @@ Como cliente quiero poder crear citas, para poder ir al taller cierta fecha con 
 * Escenario positivo:
 El cliente crea una cita proporcionando la fecha, una descripción, si es urgente, el tipo de cita y un vehículo propio que será requerida en un formulario.
 * Escenario negativo:
-El cliente intenta crear una cita con una fecha pasada.
-* Escenario negativo:
 El cliente intenta crear una cita que no tiene asignada un vehículo, por lo que se le redirije al formulario.
 * Escenario negativo:
 El cliente intenta crear una cita que tiene algún campo vacío, por lo que se le redirije al formulario.
@@ -32,9 +30,7 @@ El cliente intenta crear una cita que tiene la fecha y/u hora en un formato inco
 ## Cliente cancela cita: Abraham y David
 Como cliente quiero poder cancelar una cita, para tener la posibilidad de anularla en caso de no poder asistir a la cita por algún imprevisto.
 * Escenario positivo:
-El cliente decide cancelar su cita, y como lo hace con un tiempo de antelación adecuada la elimina sin problema.
-* Escenario negativo:
-El cliente decide cancelar su cita, pero como lo hace a menos de 24H de su cita, el sistema no le deja cancelar su cita.
+El cliente decide cancelar su cita, y la elimina sin problema.
 * Escenario negativo:
 El cliente intenta cancelar una cita de otro usuario, pero el sistema se lo impide.
 
