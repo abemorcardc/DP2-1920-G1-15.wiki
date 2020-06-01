@@ -65,10 +65,6 @@ Como cliente quiero poder actualizar mi vehículo para poder modificar los datos
 Un cliente accede a los datos de su vehículo, los modifica de forma adecuada y el sistema actualiza el vehículo.
 * Escenario negativo:
 Un cliente intenta actualizar un vehículo con el kilometraje negativo y el sistema le impide realizar la modificación.
-* Escenario negativo:
-Un cliente intenta actualizar un vehículo que no es suyo, por lo que el sistema se lo impide.
-* Escenario negativo:
-Un cliente intenta actualizar un vehículo que tiene errores en algunos de los campos, por lo que se le redirije al formulario.
 
 ## Cliente da de baja vehículo: Javier y Abel
 Como cliente quiero poder dar de baja mi vehículo del sistema para poder quitar de mi perfil vehículos que ya no me pertenecen.
