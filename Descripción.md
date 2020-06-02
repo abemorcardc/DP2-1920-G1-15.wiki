@@ -16,16 +16,9 @@ De este modo, un cliente podrá ver qué averías presentan sus vehículos, cuan
 [Diagrama](https://drive.google.com/file/d/171qdq2qYtiYZGNU95VdJor9reqV4swFc/view?usp=sharing)
 
 ### Reglas de negocio
-* Un cliente no puede tener más de tres citas pendientes.
+* Un cliente no puede cancelar una cita si el estado de la cita no es pendiente.
 
-* Un cliente no puede anular una cita a menos de 24 horas de que esta tenga lugar.
+* Un mecánico no puede acceder a las citas de otro mecánico.
 
-* Un mecánico no puede tener 2 o más citas programadas el mismo día a la misma hora.
+* Un cliente no puede dar de baja un vehículo que tenga citas pendientes o aceptadas.
 
-* Un vehículo cuyo kilometraje sea superior a 80.000Km, aumenta el precio de solucionar cualquier avería en un 5%.
-
-* El tiempo de una cita no debe ser menor a 10 minutos, solo se puede modificar si ya ha sido finalizada.
-
-* Un mecánico no puede tener asignado más de 10 averías no reparadas en los últimos 30 días.
-
-* Un vehículo no puede tener más de una cita en el mismo día.
