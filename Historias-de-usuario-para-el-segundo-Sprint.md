@@ -13,19 +13,13 @@ Como cliente quiero poder mostrar los detalles de mis citas, podrá observar la 
 El cliente selecciona una de las citas de su lista de citas y podrá observar fecha 04/05/2020, "quiero cambiar la llanta de la rueda", no es urgente, la cita es para preparar la itv, coste y duración 0 porque no se ha realizado, está pendiente de aceptación y el mecánico pendiente de asignación.
 * Escenario negativo:
 El cliente intenta acceder a los detalles de una cita que no es suya.
-* Escenario negativo:
-El cliente intenta acceder a los detalles de una cita que no existe.
 
 ## Cliente crea cita: Abraham y David
 Como cliente quiero poder crear citas, para poder ir al taller cierta fecha con la confianza de que habrá un mecánico disponible que me atenderá.
 * Escenario positivo:
 El cliente crea una cita proporcionando la fecha, una descripción, si es urgente, el tipo de cita y un vehículo propio que será requerida en un formulario.
 * Escenario negativo:
-El cliente intenta crear una cita que no tiene asignada un vehículo, por lo que se le redirije al formulario.
-* Escenario negativo:
-El cliente intenta crear una cita que tiene algún campo vacío, por lo que se le redirije al formulario.
-* Escenario negativo:
-El cliente intenta crear una cita que tiene la fecha y/u hora en un formato incorrecto, por lo que se le redirije al formulario.
+El cliente intenta crear una cita que tiene algún campo vacío, por lo que se le redirige al formulario.
 
 ## Cliente cancela cita: Abraham y David
 Como cliente quiero poder cancelar una cita, para tener la posibilidad de anularla en caso de no poder asistir a la cita por algún imprevisto.
